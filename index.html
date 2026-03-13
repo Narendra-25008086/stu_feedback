@@ -3,7 +3,7 @@
 
 <head>
 
-<title>Student Feedback System</title>
+<title>Meeting Feedback System</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -15,45 +15,86 @@
 
 <div class="container">
 
-<h1>🔥 Student Feedback</h1>
+<h1>🔥 IDEA Lab Meeting Feedback</h1>
 
-<input id="name" placeholder="Student Name">
+<input id="name" placeholder="Your Name">
 
 <input id="regno" placeholder="Register Number">
 
-<input id="department" placeholder="Department">
-<input id="subject" placeholder="Subject Name">
+<input id="name" placeholder="Your Name">
+
+<input id="regno" placeholder="Register Number">
+
+<select id="department">
+
+<option value="">Select Department</option>
+<option value="cse">CSE</option>
+<option value="aiml">AI & ML</option>
+<option value="aids">AI & DS</option>
+<option value="it">IT</option>
+<option value="ece">ECE</option>
+<option value="eee">EEE</option>
+<option value="mech">MECH</option>
+<option value="civil">CIVIL</option>
+<option value="nvm">NVM</option>
+<option value="cs">CS</option>
+</select>
+
+<input id="meetingtopic" placeholder="Meeting Topic / Project Name">
 
 
-<input id="teacher" placeholder="Teacher Name">
+<select id="role">
 
-<select id="rating">
+<option value="">Select Your Interested Role</option>
 
-<option value="">Select Rating</option>
+<option value="frontend">Frontend Developer</option>
+<option value="backend">Backend Developer</option>
+<option value="fullstack">Full Stack Developer</option>
 
-<option value="1">⭐ 1</option>
-<option value="2">⭐⭐ 2</option>
-<option value="3">⭐⭐⭐ 3</option>
-<option value="4">⭐⭐⭐⭐ 4</option>
-<option value="5">⭐⭐⭐⭐⭐ 5</option>
+<option value="datascience">Data Science</option>
+<option value="ml">Machine Learning</option>
+<option value="modeltraining">Model Training</option>
+<option value="ai">AI Development</option>
+
+<option value="uiux">UI / UX Designer</option>
+<option value="mobile">Mobile App Developer</option>
+
+<option value="database">Database Management</option>
+<option value="cloud">Cloud / DevOps</option>
+
+<option value="testing">Testing / Quality Assurance</option>
+<option value="management">Project Coordination</option>
 
 </select>
 
-<textarea id="feedback" placeholder="Write feedback"></textarea>
+
+<select id="rating">
+
+<option value="">Rate the Meeting</option>
+
+<option value="1">⭐ 1 - Poor</option>
+<option value="2">⭐⭐ 2 - Average</option>
+<option value="3">⭐⭐⭐ 3 - Good</option>
+<option value="4">⭐⭐⭐⭐ 4 - Very Good</option>
+<option value="5">⭐⭐⭐⭐⭐ 5 - Excellent</option>
+
+</select>
+
+
+<textarea id="feedback" placeholder="Write your feedback about the meeting"></textarea>
 
 <button onclick="submitFeedback()">Submit Feedback</button>
 
 </div>
 
 
-
 <div id="popup" class="popup">
 
 <div class="popup-box">
 
-<h2>🔥 Success</h2>
+<h2>✅ Success</h2>
 
-<p>Feedback submitted successfully</p>
+<p>Your feedback has been submitted successfully.</p>
 
 <button onclick="closePopup()">OK</button>
 
@@ -62,9 +103,12 @@
 </div>
 
 <script src="script.js"></script>
+
+
 <footer class="footer">
-Developed by <span>RaghulRaja</span>
+Developed by <strong>NARENDRA KRISHNAN KS</strong>
 </footer>
+
 </body>
 
 </html>
