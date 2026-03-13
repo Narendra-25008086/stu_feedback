@@ -17,12 +17,11 @@
 
 <h1>🔥 IDEA Lab Meeting Feedback</h1>
 
+<input id="name" placeholder="Your Name" required>
 
-<input id="name" placeholder="Your Name">
+<input id="regno" placeholder="Register Number" required>
 
-<input id="regno" placeholder="Register Number">
-
-<select id="department">
+<select id="department" required>
 
 <option value="">Select Department</option>
 <option value="cse">CSE</option>
@@ -35,10 +34,10 @@
 <option value="civil">CIVIL</option>
 <option value="nvm">NVM</option>
 <option value="cs">CS</option>
+
 </select>
 
 <input id="meetingtopic" placeholder="Meeting Topic / Project Name">
-
 
 <select id="role">
 
@@ -64,11 +63,9 @@
 
 </select>
 
-
 <select id="rating">
 
 <option value="">Rate the Meeting</option>
-
 <option value="1">⭐ 1 - Poor</option>
 <option value="2">⭐⭐ 2 - Average</option>
 <option value="3">⭐⭐⭐ 3 - Good</option>
@@ -77,13 +74,14 @@
 
 </select>
 
-
 <textarea id="feedback" placeholder="Write your feedback about the meeting"></textarea>
 
 <button onclick="submitFeedback()">Submit Feedback</button>
 
 </div>
 
+
+<!-- Success Popup -->
 
 <div id="popup" class="popup">
 
@@ -99,13 +97,19 @@
 
 </div>
 
+
 <script src="script.js"></script>
 
-<footer class="footer">
-Meeting conducted by <strong>NARENDRA KRISHNAN KS</strong> <br>
-Under the guidance of <strong>Dr. Yuvaraj</strong> | IDEA Lab
-</footer>
+
+<!-- Footer -->
+
+<div class="footer">
+
+<p>Meeting conducted by <strong>NARENDRA KRISHNAN KS</strong></p>
+
+<p>Faculty Mentor: <strong>Dr. Yuvaraj</strong> | IDEA Lab</p>
+
+</div>
 
 </body>
-
 </html>

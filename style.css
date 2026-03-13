@@ -1,17 +1,16 @@
 body{
-
 margin:0;
-font-family:Arial;
+font-family:Arial, sans-serif;
 background:linear-gradient(135deg,#ff6a00,#ffcc00);
-height:100vh;
+min-height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
-
 }
 
-.container{
+/* Form Container */
 
+.container{
 background:#111;
 padding:30px;
 border-radius:15px;
@@ -19,18 +18,19 @@ width:350px;
 text-align:center;
 box-shadow:0 0 20px #ff6a00;
 animation:glow 2s infinite alternate;
-
 }
+
+/* Heading */
 
 h1{
-
 color:#ff9d00;
 text-shadow:0 0 10px #ff6a00;
-
+margin-bottom:20px;
 }
 
-input,select,textarea{
+/* Inputs */
 
+input,select,textarea{
 width:100%;
 padding:12px;
 margin:8px 0;
@@ -38,17 +38,19 @@ border:none;
 border-radius:6px;
 background:#1c1c1c;
 color:white;
-
+font-size:14px;
 }
+
+/* Textarea */
 
 textarea{
-
 height:80px;
-
+resize:none;
 }
 
-button{
+/* Button */
 
+button{
 width:100%;
 padding:12px;
 margin-top:10px;
@@ -58,27 +60,24 @@ background:linear-gradient(90deg,#ff3c00,#ffae00);
 color:white;
 font-weight:bold;
 cursor:pointer;
-
+transition:0.3s;
 }
 
 button:hover{
-
 transform:scale(1.05);
 box-shadow:0 0 20px #ff6a00;
-
 }
 
-@keyframes glow{
+/* Glow Animation */
 
+@keyframes glow{
 from{box-shadow:0 0 10px #ff6a00;}
 to{box-shadow:0 0 30px #ff6a00;}
-
 }
 
 /* Popup */
 
 .popup{
-
 position:fixed;
 top:0;
 left:0;
@@ -88,11 +87,9 @@ background:rgba(0,0,0,0.8);
 display:none;
 justify-content:center;
 align-items:center;
-
 }
 
 .popup-box{
-
 background:#111;
 padding:30px;
 border-radius:10px;
@@ -100,41 +97,37 @@ text-align:center;
 color:white;
 width:260px;
 box-shadow:0 0 20px #ff6a00;
-
 }
 
 .popup-box h2{
-
 color:#ff6a00;
-
 }
 
 .popup-box button{
-
 margin-top:15px;
 background:#ff6a00;
 border:none;
 padding:10px 20px;
 border-radius:5px;
 color:white;
-
+cursor:pointer;
 }
+
+/* Footer */
+
 .footer{
-
 position:fixed;
-bottom:10px;
+bottom:0;
+left:0;
 width:100%;
-text-align:center;
+background:#111;
 color:white;
+text-align:center;
+padding:12px;
 font-size:14px;
-letter-spacing:1px;
-
+box-shadow:0 -2px 10px rgba(0,0,0,0.6);
 }
 
-.footer span{
-
-color:#03000c;
-font-weight:bold;
-text-shadow:0 0 10px #e8e6e5;
-
+.footer strong{
+color:#00ffd5;
 }
